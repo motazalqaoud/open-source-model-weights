@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "open-source-model-weights"
+abstract: "Model cards, evaluation results, and download and verify tooling for trained medical-imaging checkpoints hosted on Hugging Face."
+type: software
+authors:
+  - family-names: Alqaoud
+    given-names: Motaz
+date-released: 2026-09-26
+license: MIT
+repository-code: "https://github.com/motazalqaoud/open-source-model-weights"

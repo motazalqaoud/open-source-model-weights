@@ -130,15 +130,11 @@ are validated prospectively, reviewed by a regulatory body, or intended to
 make or defer an actual diagnosis. See each model card for dataset-specific
 caveats.
 
-## About the author
+## Citation
 
-**Motaz Alqaoud, PhD**
-- PhD in Biomedical Engineering with focus on medical image analysis and deep learning
-- Senior AI/ML Engineer specializing in medical imaging, segmentation models, and clinical AI systems
-- GitHub: [@motazalqaoud](https://github.com/motazalqaoud)
-- Hugging Face: [@motazalqaoud](https://huggingface.co/motazalqaoud)
-- LinkedIn: [linkedin.com/in/motazalqaoud](https://linkedin.com/in/motazalqaoud)
+If you use this software, please cite it; GitHub's "Cite this repository" button reads
+[`CITATION.cff`](CITATION.cff).
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT
